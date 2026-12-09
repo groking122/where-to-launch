@@ -24,6 +24,7 @@ It is kept by [Daily Shipped](https://dailyshipped.com), a free daily paper of n
 | [Aura++](https://auraplusplus.com) | Daily | Limited | $29 skip the queue; $69 homepage spotlight | For the followed link | Followed for winners only | 5 free launches a day; free links nofollow unless top 3 with verified badge. |
 | [Awesome Indie](https://awesomeindie.com) | Daily | Limited | $9.99 skip the line; $29.99 or $59.99 above the list | No | Followed for winners only | Free queue about three months; link turns followed after 20 upvotes. |
 | [BetaList](https://betalist.com) | Daily | No | Paid plans featured in about 14, 3 or 1 days (price shown at checkout) | No | Followed | All submissions now require payment; declined ones are refunded. About 20 a day. |
+| [CodeTrendy](https://codetrendy.com) | Directory | Limited | $21, $39 or $99 one time to go live at once and be pinned in your category; $30 a month pinned on the homepage | Yes | Nofollow (followed for paid listings) | Free listings need the badge on your homepage, wait 30 days or more and are marked Unverified. |
 | [Daily Shipped](https://dailyshipped.com) | Daily | Yes | No | No | Followed once claimed |  |
 | [DebutPin](https://debutpin.com) | Weekly | Yes | $10 for a 30-day homepage slot | ? | ? | Weekly board resets Mondays; the price is from its homepage. |
 | [DevHunt](https://devhunt.org) | Weekly | Limited | $49 launch week; $99 to $199 boosts lead the launch email | No | Nofollow | Free gets a permanent nofollow page; the launch week and dofollow link cost $49. |
